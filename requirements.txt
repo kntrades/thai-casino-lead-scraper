@@ -1,0 +1,25 @@
+# Core HTTP & parsing
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==5.1.0
+python-dotenv==1.0.0
+
+# Telegram
+telethon==1.34.0
+
+# Browser automation (Facebook, LINE, WhatsApp, Instagram, TikTok DMs)
+playwright==1.42.0
+
+# Excel export
+openpyxl==3.1.2
+
+# Google Sheets export
+gspread==6.0.2
+google-auth==2.28.2
+google-auth-oauthlib==1.2.0
+
+# Firecrawl web scraping
+firecrawl-py>=1.0.0
+
+# DuckDuckGo web search (free, no API key)
+ddgs>=9.0.0
